@@ -13,5 +13,6 @@ Take a screenshot that shows the integration request and the Lambda function it 
 Name the Lambda function from your screenshot. Why did Chalice create this function instead of using `book-analyzer-dev-analyze_new_book` from Lab 07?
 
 **Your answer:**
+the actions are triggered by different things. One is an S3 event handler which runs a file and lands in the bucket. The API gate way never crosses over to it.
 
 ...
